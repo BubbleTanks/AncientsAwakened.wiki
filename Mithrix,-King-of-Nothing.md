@@ -1,5 +1,6 @@
 # Mithrix, King of Nothing [Act 3]
-
+From Risk of Rain 2.
+***
 ### Shaped Glass
 Upon pickup, Enchant all Attacks in your deck with Design and lose half your Max HP. (Design - Replay 1.)
 ### Shared Design
