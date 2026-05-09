@@ -1,0 +1,74 @@
+# Sebastian, Disgraced Handyman [Act 2]
+***
+### Experimental Serum
+Upon pickup, obtain an **Ancient Card**.
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/60065c9d-dae2-4802-8036-54fea7dce178" />
+
+| Name | Cost | Description |
+| ---------- | ---------- | ---------- |
+| Cinderborn | 2 | **Retain**. Lose 2 HP twice. Heal 16(20) HP. Exhaust. |
+| Viper | 1 | **Sly**. Apply 4(6) **Poison**. Whenever you discard another card, add this to your **Hand**. |
+| Starfaller | 1 | **Retain**. **Forge** 7(10). Return this card to your **Hand**. |
+| Electrolyze | 2 | **Channel** 4(5) **Lightning**. Gain 4(5) **Focus** this turn. |
+| Necrotic Burst | 0 | **Summon** 4(6). **Transform** your **Hand** into **Necrotic Burst**(+). |
+
+### Flash Beacon
+Every **4** turns, ALL enemies lose **10** **Strength** for **1** turn.
+
+a
+
+### Glowing Vial
+You may **Mutate** any number of times at Rest Sites as a free action.
+
+(Mutate - **Transform** **1** card in your **Deck** and lose **8** HP.)
+
+a
+<img width="450" height="150" alt="image" src="https://github.com/user-attachments/assets/1c9a6044-a2fd-4625-a685-61dc76b8d689" />
+
+### Medical Kit
+When you enter a Rest Site, procure a **Neloprephine Shot**.
+
+(Neloprephine Shot - )
+
+a
+
+### Saline Infuser
+Potions can be used twice.
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/b58ae67c-b218-49b2-b53c-07a991955036" />
+
+### Sebastian's Scanner
+Upon pickup, mark 10 random combats. Rewards in those rooms contain an additional relic reward.
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/48c68c6d-abd7-49af-affb-ad2286cb5194" />
+
+### Sebby Charm
+Upon pickup, choose a **Power** in your **Deck** to **Enchant** with **Charmed**.
+
+(Charmed - This card gains **Replay** **1**.)
+
+a
+<img width="400" height="100" alt="image" src="https://github.com/user-attachments/assets/e43c293c-1e19-4795-b4d9-e0e8dc51e47a" />
+
+### Shipping Request
+Upon pickup, add **1** **Heavy Crate** and **1** **Weighed Down** to your **Deck**. The crate will be opened after defeating the boss.
+
+(Heavy Crate 
+(Weighed Down 
+
+a
+
+### Shotgun Shells
+Upon pickup, add **1** **Triple Barrel Shotgun** to your **Deck**.
+
+(Triple Barrel Shotgun [Attack - Cost 1] Deal 8(10) damage to ALL enemies 3 times. Draw 2 cards)
+
+a
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/c3114532-797b-49bd-9ffd-5e47130fc106" />
+
+### Wildlife Documents
+At the start of combat, apply **3** **Disadvantaged** to ALL enemies
+
+<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/3f3dd603-38b4-4db7-aa9e-47a6618af3cf" />
+
