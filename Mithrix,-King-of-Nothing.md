@@ -6,6 +6,19 @@ Upon pickup, **Transform** your **Strikes** and **Defends** with **Perfected** v
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/09ec4fc4-97a0-49eb-a283-1da433ec2ce7" />
 
+| Name | Cost | Description |
+| ---------- | ---------- | ---------- |
+| Demonic Strike | 1 | Deal 10(15) damage. Apply 1(2) **Vulnerable**. |
+| Demonic Defend | 1 | Gain 12(18) **Block**. Lose 1 HP. **Exhaust**. |
+| Deadly Strike | 1 | **Sly**. Deal 6(9) damage. Apply 5(7) **Poison**. |
+| Deadly Defend | 1 | Gain 5(8) **Block**. Add 2 **Shivs** into your **Hand**. Draw 1 card. |
+| Cosmic Strike | 1 | Deal 6(9) damage. **Forge** 8(12). Gain 2 Stars. |
+| Cosmic Defend | 1 | Gain 9(12) **Block**. Add 1 random Minion card into your **Hand**. |
+| Eternal Strike | 1 | **Osty** deals 10(14) damage. Apply 15(20) **Doom**. |
+| Eternal Defend | 1 | **Summon** 8(11). Add a **Soul**(+) into your draw pile. |
+| Empowered Strike | 0 | Deal 6(9) damage twice. Add a **Dazed** into your hand. |
+| Empowered Defend | 1 | Gain 8(11) **Block**. Gain 1 **Focus** this turn. |
+
 ### Artifact of Command
 Upon pickup, choose any **1** non-special card to add to your deck.
 
@@ -45,7 +58,7 @@ Enchant all card rewards with **Mass**.
 ### Shaped Glass
 Upon pickup, **Enchant** all Attacks in your deck with **Design** and lose half your Max HP.
 
-(Design - This card gains Replay 1.)
+(Design - This card gains **Replay** **1**.)
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/c131ae01-47c7-4cd9-a06d-a8122567937a" />
 <img width="450" height="120" alt="image" src="https://github.com/user-attachments/assets/21a96b03-4f52-4d98-a2e5-8b8c562d692a" />
@@ -58,7 +71,7 @@ At the end of combat, you may remove **2** cards from your deck if you took no u
 ### Starseed  
 Upon pickup, obtain **5** **Rare** card rewards. Add **Egocentrism** to your deck.
 
-(Egocentrism [Curse - Cost 2] If this is in your hand at the end of your turn, Transform ALL cards in your hand into Egocentrism. Eternal.)
+(Egocentrism [Curse - Cost 2] If this is in your hand at the end of your turn, **Transform** ALL cards in your hand into **Egocentrism**. **Eternal**.)
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/773503e4-2fa3-4c3d-b79f-c80d53d1d995" />
 <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/c1dbd4cd-4bf1-4cb9-a6a5-f9090a8b9a75" />
