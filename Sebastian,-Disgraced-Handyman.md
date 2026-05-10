@@ -59,8 +59,9 @@ Upon pickup, add **1** **Heavy Crate** and **1** **Weighed Down** to your **Deck
 (Weighed Down [Curse - U] - **Unplayable**. **Innate**. **Retain**. **Eternal**.)
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/6e102cd3-1148-493c-b674-e3ff4d1cda78" />
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/fa313b91-facd-460c-b302-b51507ae8672" />
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/4af3915d-17aa-4b2e-87d7-8a06db9803c5" />
+
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/033b064e-ef68-44ac-a260-e1c2ac982489" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/4fdfa39e-4824-40d0-9eb1-f8e21d0f3b44" />
 
 ### Shotgun Shells
 Upon pickup, add **1** **Triple Barrel Shotgun** to your **Deck**.
