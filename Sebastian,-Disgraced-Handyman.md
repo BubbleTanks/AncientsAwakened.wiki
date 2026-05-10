@@ -16,27 +16,28 @@ Upon pickup, obtain an **Ancient Card**.
 ### Flash Beacon
 Every **4** turns, ALL enemies lose **10** **Strength** for **1** turn.
 
-a
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/99c4ea32-e747-4b67-be13-31289401e069" />
 
 ### Glowing Vial
 You may **Mutate** any number of times at Rest Sites as a free action.
 
 (Mutate - **Transform** **1** card in your **Deck** and lose **8** HP.)
 
-a
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/7971cb25-1474-41a7-a7b0-9fa36bed0948" />
 <img width="450" height="150" alt="image" src="https://github.com/user-attachments/assets/1c9a6044-a2fd-4625-a685-61dc76b8d689" />
 
 ### Medical Kit
 When you enter a Rest Site, procure a **Neloprephine Shot**.
 
-(Neloprephine Shot - )
+(Neloprephine Shot - Heal for **15%** of your Max HP.)
 
-a
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/84524ed5-b53f-48a8-bb1e-7569b8b6a649" />
 
 ### Saline Infuser
 Potions can be used twice.
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/b58ae67c-b218-49b2-b53c-07a991955036" />
+<img width="400" height="100" alt="image" src="https://github.com/user-attachments/assets/ecd514d1-1bdb-420f-a205-31700a160d88" />
 
 ### Sebastian's Scanner
 Upon pickup, mark 10 random combats. Rewards in those rooms contain an additional relic reward.
@@ -48,27 +49,30 @@ Upon pickup, choose a **Power** in your **Deck** to **Enchant** with **Charmed**
 
 (Charmed - This card gains **Replay** **1**.)
 
-a
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/e3a3e4c7-c984-4a10-9d58-71395cfc8064" />
 <img width="400" height="100" alt="image" src="https://github.com/user-attachments/assets/e43c293c-1e19-4795-b4d9-e0e8dc51e47a" />
 
 ### Shipping Request
 Upon pickup, add **1** **Heavy Crate** and **1** **Weighed Down** to your **Deck**. The crate will be opened after defeating the boss.
 
-(Heavy Crate 
-(Weighed Down 
+(Heavy Crate [Quest - U] - **Unplayable**. Will be opened after defeating the boss.)  
+(Weighed Down [Curse - U] - **Unplayable**. **Innate**. **Retain**. **Eternal**.)
 
-a
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/6e102cd3-1148-493c-b674-e3ff4d1cda78" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/fa313b91-facd-460c-b302-b51507ae8672" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/4af3915d-17aa-4b2e-87d7-8a06db9803c5" />
 
 ### Shotgun Shells
 Upon pickup, add **1** **Triple Barrel Shotgun** to your **Deck**.
 
 (Triple Barrel Shotgun [Attack - Cost 1] Deal 8(10) damage to ALL enemies 3 times. Draw 2 cards)
 
-a
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/ccdc3ff9-c499-466e-a788-67203a5dc7c0" />
 <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/c3114532-797b-49bd-9ffd-5e47130fc106" />
 
 ### Wildlife Documents
 At the start of combat, apply **3** **Disadvantaged** to ALL enemies
 
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/3469c713-51ba-441b-be99-59150a8c9bae" />
 <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/3f3dd603-38b4-4db7-aa9e-47a6618af3cf" />
 
