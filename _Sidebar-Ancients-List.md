@@ -1,6 +1,6 @@
 # Ancients List
 ## Act 2
-Sebastian (Planned)  
+[Sebastian, Disgraced Handyman](https://github.com/BubbleTanks/AncientsAwakened/wiki/Sebastian,-Disgraced-Handyman)
 Leshy (Planned)
 
 ## Act 3
