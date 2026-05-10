@@ -32,12 +32,12 @@ When you enter a Rest Site, procure a **Neloprephine Shot**.
 (Neloprephine Shot - Heal for **15%** of your Max HP.)
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/84524ed5-b53f-48a8-bb1e-7569b8b6a649" />
+<img width="400" height="100" alt="image" src="https://github.com/user-attachments/assets/ecd514d1-1bdb-420f-a205-31700a160d88" />
 
 ### Saline Infuser
 Potions can be used twice.
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/b58ae67c-b218-49b2-b53c-07a991955036" />
-<img width="400" height="100" alt="image" src="https://github.com/user-attachments/assets/ecd514d1-1bdb-420f-a205-31700a160d88" />
 
 ### Sebastian's Scanner
 Upon pickup, mark 10 random combats. Rewards in those rooms contain an additional relic reward.
