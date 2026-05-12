@@ -7,11 +7,11 @@ Upon pickup, obtain an **Ancient Card**.
 
 | Name | Cost | Description |
 | ---------- | ---------- | ---------- |
-| Cinderborn | 2 | **Retain**. Lose 2 HP twice. Heal 16(20) HP. Exhaust. |
+| Cinderborn | 2 | **Retain**. Lose 2 HP 3 times. Heal 12(16) HP. Exhaust. |
 | Viper | 1 | **Sly**. Apply 4(6) **Poison**. Whenever you discard another card, add this to your **Hand**. |
-| Starfaller | 1 | **Retain**. **Forge** 7(10). Return this card to your **Hand**. |
+| Starfaller | 1 | **Retain**. **Forge** 5(7). Return this card to your **Hand**. |
 | Electrolyze | 2 | **Channel** 4(5) **Lightning**. Gain 4(5) **Focus** this turn. |
-| Necrotic Burst | 0 | **Summon** 4(6). **Transform** your **Hand** into **Necrotic Burst**(+). |
+| Necrotic Burst | 0 | **Summon** 3(5). **Transform** your **Hand** into **Necrotic Burst**(+). |
 
 ### Flash Beacon
 Every **4** turns, ALL enemies lose **10** **Strength** for **1** turn.
@@ -57,6 +57,7 @@ Upon pickup, add **1** **Heavy Crate** and **1** **Weighed Down** to your **Deck
 
 (Heavy Crate [Quest - U] - **Unplayable**. Will be opened after defeating the boss.)  
 (Weighed Down [Curse - U] - **Unplayable**. **Innate**. **Retain**. **Eternal**.)
+(The crate contains 200-300 gold, 2 potions, 1 common relic, 2 uncommon relics, 1 rare relic, 1 rare card reward, 3 regular card rewards, and 2 card removals.)
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/6e102cd3-1148-493c-b674-e3ff4d1cda78" />
 
@@ -66,10 +67,10 @@ Upon pickup, add **1** **Heavy Crate** and **1** **Weighed Down** to your **Deck
 ### Shotgun Shells
 Upon pickup, add **1** **Triple Barrel Shotgun** to your **Deck**.
 
-(Triple Barrel Shotgun [Attack - Cost 1] Deal 8(10) damage to ALL enemies 3 times. Draw 2 cards)
+(Triple Barrel Shotgun [Attack - Cost 1] Deal 6(8) damage to ALL enemies 3 times. Draw 2 cards)
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/ccdc3ff9-c499-466e-a788-67203a5dc7c0" />
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/c3114532-797b-49bd-9ffd-5e47130fc106" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/e3e6577e-97a3-4585-a70f-72776fdf38d0" />
 
 ### Wildlife Documents
 At the start of combat, apply **3** **Disadvantaged** to ALL enemies
