@@ -13,10 +13,10 @@ Upon pickup, **Transform** your **Strikes** and **Defends** with **Perfected** v
 | Deadly Strike | 1 | **Sly**. Deal 6(9) damage. Apply 5(7) **Poison**. |
 | Deadly Defend | 1 | Gain 5(8) **Block**. Add 2 **Shivs** into your **Hand**. Draw 1(2) card(s). |
 | Cosmic Strike | 1 | Deal 6(9) damage. **Forge** 8(12). Gain 2 Stars. |
-| Cosmic Defend | 1 | Gain 9(12) **Block**. Add 1 random Minion card into your **Hand**. |
-| Eternal Strike | 1 | **Osty** deals 8(10) damage. Apply 10(15) **Doom**. |
-| Eternal Defend | 1 | **Summon** 8(11). Add a **Soul**(+) into your draw pile. |
-| Empowered Strike | 0 | Deal 6(8) damage twice. **Channel** 1 **Glass**. Add a **Dazed** into your hand. |
+| Cosmic Defend | 1 | Gain 7(10) **Block**. Add 1 random Minion card into your **Hand**. |
+| Eternal Strike | 1 | **Osty** deals 6(9) damage. Apply 10(15) **Doom**. |
+| Eternal Defend | 1 | **Summon** 7(9). Add a **Soul**(+) into your draw pile. |
+| Empowered Strike | 0 | Deal 3(5) damage twice. **Channel** 1 **Glass**. Add a **Dazed** into your hand. |
 | Empowered Defend | 1 | Gain 5(8) **Block**. **Channel** 2 **Frost**. Gain 1 **Focus** this turn. |
 
 ### Artifact of Command
