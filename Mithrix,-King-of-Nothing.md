@@ -11,7 +11,7 @@ Upon pickup, **Transform** your **Strikes** and **Defends** with **Perfected** v
 | Demonic Strike | 1 | Deal 9(12) damage. Gain 1 **Strength**. Apply 1(2) **Vulnerable**. |
 | Demonic Defend | 1 | Gain 12(18) **Block**. Lose 1 HP. **Exhaust**. |
 | Deadly Strike | 1 | **Sly**. Deal 6(9) damage. Apply 5(7) **Poison**. |
-| Deadly Defend | 1 | Gain 5(8) **Block**. Add 2 **Shivs** into your **Hand**. Draw 1 card. |
+| Deadly Defend | 1 | Gain 5(8) **Block**. Add 2 **Shivs** into your **Hand**. Draw 1(2) card(s). |
 | Cosmic Strike | 1 | Deal 6(9) damage. **Forge** 8(12). Gain 2 Stars. |
 | Cosmic Defend | 1 | Gain 9(12) **Block**. Add 1 random Minion card into your **Hand**. |
 | Eternal Strike | 1 | **Osty** deals 8(10) damage. Apply 10(15) **Doom**. |
