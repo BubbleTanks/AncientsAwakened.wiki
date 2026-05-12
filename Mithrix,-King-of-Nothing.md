@@ -8,16 +8,16 @@ Upon pickup, **Transform** your **Strikes** and **Defends** with **Perfected** v
 
 | Name | Cost | Description |
 | ---------- | ---------- | ---------- |
-| Demonic Strike | 1 | Deal 10(15) damage. Apply 1(2) **Vulnerable**. |
+| Demonic Strike | 1 | Deal 9(12) damage. Gain 1 **Strength**. Apply 1(2) **Vulnerable**. |
 | Demonic Defend | 1 | Gain 12(18) **Block**. Lose 1 HP. **Exhaust**. |
 | Deadly Strike | 1 | **Sly**. Deal 6(9) damage. Apply 5(7) **Poison**. |
 | Deadly Defend | 1 | Gain 5(8) **Block**. Add 2 **Shivs** into your **Hand**. Draw 1 card. |
 | Cosmic Strike | 1 | Deal 6(9) damage. **Forge** 8(12). Gain 2 Stars. |
 | Cosmic Defend | 1 | Gain 9(12) **Block**. Add 1 random Minion card into your **Hand**. |
-| Eternal Strike | 1 | **Osty** deals 10(14) damage. Apply 15(20) **Doom**. |
+| Eternal Strike | 1 | **Osty** deals 8(10) damage. Apply 10(15) **Doom**. |
 | Eternal Defend | 1 | **Summon** 8(11). Add a **Soul**(+) into your draw pile. |
-| Empowered Strike | 0 | Deal 6(9) damage twice. Add a **Dazed** into your hand. |
-| Empowered Defend | 1 | Gain 8(11) **Block**. Gain 1 **Focus** this turn. |
+| Empowered Strike | 0 | Deal 6(8) damage twice. **Channel** 1 **Glass**. Add a **Dazed** into your hand. |
+| Empowered Defend | 1 | Gain 5(8) **Block**. **Channel** 2 **Frost**. Gain 1 **Focus** this turn. |
 
 ### Artifact of Command
 Upon pickup, choose any **1** non-special card to add to your **Deck**.
