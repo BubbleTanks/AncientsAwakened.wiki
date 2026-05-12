@@ -1,5 +1,17 @@
 # Mithrix, King of Nothing [Act 3]
 From Risk of Rain 2.
+| Pool | Relic | Weight |
+| ---------- | ---------- | ---------- |
+| 1 | Shared Design | 3 |
+| 1 | Shaped Glass | 2 |
+| 1 | Pillar of Mass | 3 |
+| 2 | Starseed | 3 |
+| 2 | Fractured Blade | 3 |
+| 2 | Monsoon Charm | 2 |
+| 3 | Flawless Hammer | 3 |
+| 3 | Artifact of Command | 1 |
+| 3 | Eulogy Zero | 2 |
+| 3 | Ancient Scepter | 3 |
 ***
 ### Ancient Scepter
 Upon pickup, **Transform** your **Strikes** and **Defends** with **Perfected** versions.
@@ -31,6 +43,7 @@ Combat relic rewards are replaced with random non-Neow **Ancient** relics.
 
 ### Flawless Hammer
 Upon pickup, add a **1** **Break Beneath Me** to your **Deck**.
+(Default Banned in Multiplayer)
 
 (Break Beneath Me [Attack - Cost 4] Deal 36(46) damage. Take an extra turn after this one.)
 
@@ -43,9 +56,10 @@ After your first turn, take an extra turn. Whenever you play a card on your firs
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/b5820aa1-ccd6-4a4e-bba8-0a69e955d51e" />
 
 ### Monsoon Charm
-All combats drop an additional relic. Rest Sites are replaced with Elites.
+All combats drop an additional relic. **Rest Sites** are replaced with **Elites**.
+(Default Banned in Multiplayer)
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/4d5265c7-3447-4fc2-b6a8-0d140f2e0a73" />
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/98791769-7682-495f-a25d-40308f4004d7" />
 
 ### Pillar of Mass
 **Enchant** all card rewards with **Mass**. 
