@@ -1,4 +1,16 @@
 # Sebastian, Disgraced Handyman [Act 2]
+| Pool | Relic | Weight |
+| ---------- | ---------- | ---------- |
+| 1 | Flash Beacon | 3 |
+| 1 | Wildlife Documents | 2 |
+| 1 | Medical Kit | 2 |
+| 2 | Sebby Charm | 4 |
+| 2 | Sebastian's Scanner | 3 |
+| 2 | Saline Infuser | 2 |
+| 3 | Shipping Request | 2 |
+| 3 | Shotgun Shells | 3 |
+| 3 | Glowing Vial | 1 |
+| 3 | Experimental Serum | 5 |
 ***
 ### Experimental Serum
 Upon pickup, obtain an **Ancient Card**.
@@ -19,20 +31,20 @@ Every **4** turns, ALL enemies lose **10** **Strength** for **1** turn.
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/99c4ea32-e747-4b67-be13-31289401e069" />
 
 ### Glowing Vial
-You may **Mutate** any number of times at Rest Sites as a free action.
+You may **Mutate** any number of times at **Rest Sites** as a free action.
 
 (Mutate - **Transform** **1** card in your **Deck** and lose **8** HP.)
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/7971cb25-1474-41a7-a7b0-9fa36bed0948" />
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/d9f96a79-4af9-464d-9867-acef9d8834dc" />
 <img width="450" height="150" alt="image" src="https://github.com/user-attachments/assets/1c9a6044-a2fd-4625-a685-61dc76b8d689" />
 
 ### Medical Kit
-When you enter a Rest Site, procure a **Neloprephine Shot**.
+Whenever you enter a Rest Site, gain **1** potion slot with a **Neloprephine Shot**.
 
-(Neloprephine Shot - Heal for **15%** of your Max HP.)
+(Neloprephine Shot - Heal for **25%** of your Max HP.)
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/84524ed5-b53f-48a8-bb1e-7569b8b6a649" />
-<img width="400" height="100" alt="image" src="https://github.com/user-attachments/assets/ecd514d1-1bdb-420f-a205-31700a160d88" />
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/904cd89c-941e-4217-a2ad-8f56c5dac9f1" />
+<img width="400" height="100" alt="image" src="https://github.com/user-attachments/assets/aa84b617-3787-4ed8-9f4a-4d1c5ec43b0c" />
 
 ### Saline Infuser
 Potions can be used twice.
