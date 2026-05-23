@@ -2,14 +2,14 @@
 From Risk of Rain 2.
 | Pool | Relic | Weight |
 | ---------- | ---------- | ---------- |
-| 1 | Shared Design | 3 |
-| 1 | Shaped Glass | 2 |
-| 1 | Pillar of Mass | 3 |
+| 1 | Shared Design | N/A |
+| 1 | Shaped Glass | N/A |
+| 1 | Pillar of Mass | N/A |
 | 2 | Starseed | 3 |
 | 2 | Fractured Blade | 3 |
 | 2 | Monsoon Charm | 2 |
 | 3 | Flawless Hammer | 3 |
-| 3 | Artifact of Command | 1 |
+| 3 | Artifact of Command | 2 |
 | 3 | Eulogy Zero | 2 |
 | 3 | Ancient Scepter | 3 |
 ***
