@@ -1,15 +1,15 @@
 # Sebastian, Disgraced Handyman [Act 2]
 | Pool | Relic | Weight |
 | ---------- | ---------- | ---------- |
-| 1 | Flash Beacon | 3 |
-| 1 | Wildlife Documents | 2 |
-| 1 | Medical Kit | 2 |
-| 2 | Sebby Charm | 4 |
+| 1 | Flash Beacon | N/A |
+| 1 | Wildlife Documents | N/A |
+| 1 | Medical Kit | N/A |
+| 2 | Sebby Charm | 3 |
 | 2 | Sebastian's Scanner | 3 |
-| 2 | Saline Infuser | 2 |
+| 2 | Saline Infuser | 3 |
 | 3 | Shipping Request | 2 |
 | 3 | Shotgun Shells | 3 |
-| 3 | Glowing Vial | 1 |
+| 3 | Glowing Vial | 2 |
 | 3 | Experimental Serum | 5 |
 ***
 ### Experimental Serum
