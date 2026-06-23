@@ -1,13 +1,14 @@
 # Mithrix, King of Nothing [Act 3]
-From Risk of Rain 2.
 | Pool | Relic | Weight |
 | ---------- | ---------- | ---------- |
 | 1 | Shared Design | N/A |
 | 1 | Shaped Glass | N/A |
 | 1 | Pillar of Mass | N/A |
+| | | |
 | 2 | Starseed | 3 |
 | 2 | Fractured Blade | 3 |
 | 2 | Monsoon Charm | 2 |
+| | | |
 | 3 | Flawless Hammer | 3 |
 | 3 | Artifact of Command | 2 |
 | 3 | Eulogy Zero | 2 |
@@ -43,11 +44,13 @@ Combat relic rewards are replaced with random non-Neow **Ancient** relics.
 
 ### Flawless Hammer
 Upon pickup, add a **1** **Break Beneath Me** to your **Deck**.
-(Default Banned in Multiplayer)
+(Multiplayer Version)
 
-(Break Beneath Me [Attack - Cost 4] Deal 36(46) damage. Take an extra turn after this one.)
+(Break Beneath Me [Attack - Cost 4] Deal 36(46) damage. Take an extra turn after this one.)  
+(Break Beneath Me (Multiplayer) [Attack - Cost 5] Deal 36(46) damage. ALL players take an extra turn after this one.)
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/31893659-c0aa-4e5b-ba3d-789c0a3f1536" />
+<img width="400" height="500" alt="20260623155751_1" src="https://github.com/user-attachments/assets/da34ef99-9ce8-457b-a118-84697ed1e51a" />
+
 <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/02a3bdf1-c2fe-4122-b629-105cb0a5d307" />
 
 ### Fractured Blade
@@ -66,7 +69,7 @@ All combats drop an additional relic. **Rest Sites** are replaced with **Elites*
 
 (Mass - This card costs 1 Energy less once per combat)
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/170dec00-8328-40ed-a6cd-34a2931582d8" />
+<img width="400" height="500" alt="20260623155802_1" src="https://github.com/user-attachments/assets/fe142f7b-4ff2-4518-9f31-7fb44ef802e9" />
 <img width="450" height="150" alt="image" src="https://github.com/user-attachments/assets/89d63650-7bba-432a-b44e-53339991e429" />
 
 ### Shaped Glass
@@ -74,7 +77,7 @@ Upon pickup, **Enchant** all Attacks in your deck with **Design** and lose half 
 
 (Design - This card gains **Replay** **1**.)
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/cc727176-7dd4-46d0-83a9-14d00beae3e3" />
+<img width="400" height="500" alt="20260623155808_1" src="https://github.com/user-attachments/assets/8de228c1-71d3-49a6-8f88-6ba7744a16d0" />
 <img width="450" height="120" alt="image" src="https://github.com/user-attachments/assets/21a96b03-4f52-4d98-a2e5-8b8c562d692a" />
 
 ### Shared Design
