@@ -71,12 +71,14 @@ Upon pickup, add **1** **Heavy Crate** and **1** **Weighed Down** to your **Deck
 
 (Heavy Crate [Quest - U] - **Unplayable**. Will be opened after defeating the boss.)  
 (Weighed Down [Curse - U] - **Unplayable**. **Innate**. **Retain**. Removed from your **Deck** after the Act 2 **Treasure Room**.)  
-The crate contains 250-300 gold, 2 potions, 1 common relic, 2 uncommon relics, 1 rare relic, 1 rare card reward, 3 regular card rewards, and 3 card removals.
+
+_The crate contains 250-300 gold, 2 potions, 1 common relic, 2 uncommon relics, 1 rare relic, 1 rare card reward, 3 regular card rewards, and 3 card removals._
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/6e102cd3-1148-493c-b674-e3ff4d1cda78" />
 
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/033b064e-ef68-44ac-a260-e1c2ac982489" />
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/4fdfa39e-4824-40d0-9eb1-f8e21d0f3b44" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/54d979c7-cd53-4253-9e9b-fc5b9fbc00e4" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/97496f8a-feb8-4774-8155-50843bdc1513" />
+
 
 ### Shotgun Shells
 Upon pickup, add **1** **Triple Barrel Shotgun** to your **Deck**.
