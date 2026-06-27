@@ -27,7 +27,7 @@ The first **Hand** you draw each combat costs **1** less Energy that turn.
 ### Film Roll
 Upon pickup, add **1** **Inscrybe** to your **Deck**.
 
-(Inscrybe [Attack - 1] - Deal 15(20) damage. Choose a card in your **Hand** to make a copy of.)  
+(Inscrybe [Attack - Cost 1] - Deal 15(20) damage. Choose a card in your **Hand** to make a copy of.)  
 
 <img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/dee396a8-743f-4ffb-aadf-a6662c99a328" />
 <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/40f78de0-e5f7-4a1e-b6b6-bf0f9f4c33a4" />
@@ -43,32 +43,28 @@ Upon pickup, obtain an additional copy of up to **3** cards in your **Deck**.
 
 <img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/887804cd-d8f9-44ae-aafc-932e8136e8cd" />
 
-### Sebastian's Scanner
-Upon pickup, mark 10 random combats. Rewards in those rooms contain an additional relic reward.
+### Miniature Moon
+Whenever you would receive **7** or less unblocked attack damage, reduce it to **1**.
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/48c68c6d-abd7-49af-affb-ad2286cb5194" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/c8000ee5-4a30-445d-8259-f8a006c4246a" />
 
-### Sebby Charm
-Upon pickup, choose a **Power** in your **Deck** to **Enchant** with **Charmed**.
+### Pack Rat
+Enemies drop an additional random reward.
+| Reward | Percentage |
+| ---------- | ---------- |
+| 10-20 Gold | 40% |
+| Potion | 30% |
+| Card Reward | 20% |
+| Relic | 10% |
 
-(Charmed - This card gains **Replay** **1**.)
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/b6926e39-7120-4537-b902-232b0601d4fa" />
 
-<img width="400" height="500" alt="20260623160951_1" src="https://github.com/user-attachments/assets/722f76cb-da72-45ba-b129-6555bdecd641" />
-<img width="400" height="100" alt="image" src="https://github.com/user-attachments/assets/e43c293c-1e19-4795-b4d9-e0e8dc51e47a" />
+### Prospecting Pick
+You may **Mine** at **Rest Sites**.  
 
-### Shipping Request
-Upon pickup, add **1** **Heavy Crate** and **1** **Weighed Down** to your **Deck**. The crate will be opened after defeating the boss.
+(Mine - Gain 250-300 **Gold**.)
 
-(Heavy Crate [Quest - U] - **Unplayable**. Will be opened after defeating the boss.)  
-(Weighed Down [Curse - U] - **Unplayable**. **Innate**. **Retain**. Removed from your **Deck** after the Act 2 **Treasure Room**.)  
-
-_The crate contains 250-300 gold, 2 potions, 1 common relic, 2 uncommon relics, 1 rare relic, 1 rare card reward, 3 regular card rewards, and 3 card removals._
-
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/6e102cd3-1148-493c-b674-e3ff4d1cda78" />
-
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/54d979c7-cd53-4253-9e9b-fc5b9fbc00e4" />
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/97496f8a-feb8-4774-8155-50843bdc1513" />
-
+<img width="450" height="110" alt="20260627153851_1" src="https://github.com/user-attachments/assets/dbcfd8c9-9954-42e0-bbcc-5778aa119f58" />
 
 ### Shotgun Shells
 Upon pickup, add **1** **Triple Barrel Shotgun** to your **Deck**.
