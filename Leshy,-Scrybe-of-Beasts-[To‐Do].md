@@ -17,33 +17,31 @@
 ### Bone Lord's Boon
 Enemies in non-Boss combats have **20%** less HP.
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/446a605d-38b4-41f9-bdc7-cb50dbe5e2dd" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/446a605d-38b4-41f9-bdc7-cb50dbe5e2dd" />
 
 ### Carving Knife
 The first **Hand** you draw each combat costs **1** less Energy that turn.
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/99c4ea32-e747-4b67-be13-31289401e069" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/4c62973d-23ba-49a1-8ec8-a2555611da7e" />
 
-### Glowing Vial
-You may **Mutate** any number of times at **Rest Sites** as a free action.
+### Film Roll
+Upon pickup, add **1** **Inscrybe** to your **Deck**.
 
-(Mutate - **Transform** **1** card in your **Deck** and lose **8** HP.)
+(Inscrybe [Attack - 1] - Deal 15(20) damage. Choose a card in your **Hand** to make a copy of.)  
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/d9f96a79-4af9-464d-9867-acef9d8834dc" />
-<img width="450" height="150" alt="image" src="https://github.com/user-attachments/assets/1c9a6044-a2fd-4625-a685-61dc76b8d689" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/dee396a8-743f-4ffb-aadf-a6662c99a328" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/40f78de0-e5f7-4a1e-b6b6-bf0f9f4c33a4" />
 
-### Medical Kit
-Whenever you enter a Rest Site, gain **1** potion slot with a **Neloprephine Shot**.
+### Fish Hook
+At the start of each **Elite** combat, **Stun** ALL enemies.  
+*(Stuns stack in multiplayer.)*
 
-(Neloprephine Shot - Heal for **15%** of your Max HP.)
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/1db4c9ab-3c24-4eca-b1f7-729cf283aeb9" />
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/904cd89c-941e-4217-a2ad-8f56c5dac9f1" />
-<img width="450" height="110" alt="20260623160715_1" src="https://github.com/user-attachments/assets/3a4ca104-75de-43d1-bb9d-35edd221c5b2" />
+### Goobert
+Upon pickup, obtain an additional copy of up to **3** cards in your **Deck**.
 
-### Saline Infuser
-Potions can be used twice.
-
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/b58ae67c-b218-49b2-b53c-07a991955036" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/887804cd-d8f9-44ae-aafc-932e8136e8cd" />
 
 ### Sebastian's Scanner
 Upon pickup, mark 10 random combats. Rewards in those rooms contain an additional relic reward.
