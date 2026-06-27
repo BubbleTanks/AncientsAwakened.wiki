@@ -5,9 +5,9 @@
 | 1 | Wildlife Documents | N/A |
 | 1 | Medical Kit | N/A |
 | | | |
-| 2 | Sebby Charm | 3 |
-| 2 | Sebastian's Scanner | 3 |
-| 2 | Saline Infuser | 3 |
+| 2 | Sebby Charm | N/A |
+| 2 | Sebastian's Scanner | N/A |
+| 2 | Saline Infuser | N/A |
 | | | |
 | 3 | Shipping Request | 2 |
 | 3 | Shotgun Shells | 3 |
