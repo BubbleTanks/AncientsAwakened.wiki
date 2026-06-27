@@ -52,7 +52,7 @@ Whenever you would receive **7** or less unblocked attack damage, reduce it to *
 Enemies drop an additional random reward.
 | Reward | Percentage |
 | ---------- | ---------- |
-| 10-20 Gold | 40% |
+| Gold (10-20) | 40% |
 | Potion | 30% |
 | Card Reward | 20% |
 | Relic | 10% |
