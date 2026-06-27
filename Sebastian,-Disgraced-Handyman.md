@@ -72,7 +72,7 @@ Upon pickup, add **1** **Heavy Crate** and **1** **Weighed Down** to your **Deck
 (Heavy Crate [Quest - U] - **Unplayable**. Will be opened after defeating the boss.)  
 (Weighed Down [Curse - U] - **Unplayable**. **Innate**. **Retain**. Removed from your **Deck** after the Act 2 **Treasure Room**.)  
 
-_The crate contains 250-300 gold, 2 potions, 1 common relic, 2 uncommon relics, 1 rare relic, 1 rare card reward, 3 regular card rewards, and 3 card removals._
+_(The crate contains 250-300 gold, 2 potions, 1 common relic, 2 uncommon relics, 1 rare relic, 1 rare card reward, 3 regular card rewards, and 3 card removals.)_
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/6e102cd3-1148-493c-b674-e3ff4d1cda78" />
 
