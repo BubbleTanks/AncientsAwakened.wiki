@@ -1,34 +1,26 @@
 # Leshy, Scrybe of  [Act 2]
 | Pool | Relic | Weight |
 | ---------- | ---------- | ---------- |
-| 1 | Flash Beacon | N/A |
-| 1 | Wildlife Documents | N/A |
-| 1 | Medical Kit | N/A |
+| 1 | Squirrel in a Bottle | N/A |
+| 1 | Pack Rat | N/A |
+| 1 | Bone Lord's Boon | N/A |
 | | | |
-| 2 | Sebby Charm | 3 |
-| 2 | Sebastian's Scanner | 3 |
-| 2 | Saline Infuser | 3 |
+| 2 | The Smoke | N/A |
+| 2 | Carving Knife | N/A |
+| 2 | Fish Hook | N/A |
+| 2 | Prospecting Pick | N/A |
 | | | |
-| 3 | Shipping Request | 2 |
-| 3 | Shotgun Shells | 3 |
-| 3 | Glowing Vial | 2 |
-| 3 | Experimental Serum | 5 |
+| 3 | Film Roll | N/A |
+| 3 | The Moon | N/A |
+| 3 | Goobert | N/A |
 ***
-### Experimental Serum
-Upon pickup, obtain an **Ancient Card**.
+### Bone Lord's Boon
+Enemies in non-Boss combats have **20%** less HP.
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/60065c9d-dae2-4802-8036-54fea7dce178" />
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/446a605d-38b4-41f9-bdc7-cb50dbe5e2dd" />
 
-| Name | Cost | Description |
-| ---------- | ---------- | ---------- |
-| Cinderborn | 2 | **Retain**. Lose 2 HP 3 times. Heal 12(16) HP. Exhaust. |
-| Viper | 1 | **Sly**. Apply 5(7) **Poison**. Whenever you discard another card, add this to your **Hand**. |
-| Starfaller | 1 | **Retain**. **Forge** 5(7). Return this card to your **Hand**. |
-| Electrolyze | 2 | **Channel** 4(5) **Lightning**. Gain 2(3) **Focus** this turn. |
-| Necrotic Burst | 0 | **Summon** 3(5). **Transform** your **Hand** into **Necrotic Burst**(+). |
-
-### Flash Beacon
-Every **4** turns, ALL enemies lose **10** **Strength** for **1** turn.
+### Carving Knife
+The first **Hand** you draw each combat costs **1** less Energy that turn.
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/99c4ea32-e747-4b67-be13-31289401e069" />
 
