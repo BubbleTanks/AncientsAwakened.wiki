@@ -64,18 +64,18 @@ You may **Mine** at **Rest Sites**.
 
 (Mine - Gain 250-300 **Gold**.)
 
-<img width="450" height="110" alt="20260627153851_1" src="https://github.com/user-attachments/assets/dbcfd8c9-9954-42e0-bbcc-5778aa119f58" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/947159c3-19bd-44f9-8661-bc1d68f440f4" />
+<img width="450" height="110" alt="image" src="https://github.com/user-attachments/assets/dbcfd8c9-9954-42e0-bbcc-5778aa119f58" />
 
-### Shotgun Shells
-Upon pickup, add **1** **Triple Barrel Shotgun** to your **Deck**.
+### Squirrel in a Bottle
+At the start of each combat, add **1** **Squirrel** into your **Hand**.
 
-(Triple Barrel Shotgun [Attack - Cost 1] Deal 6(8) damage to ALL enemies 3 times. Draw 2 cards)
+(Squirrel [Skill - Cost 0] - **Retain**. Draw 3 cards. **Exhaust**.)
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/ccdc3ff9-c499-466e-a788-67203a5dc7c0" />
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/e3e6577e-97a3-4585-a70f-72776fdf38d0" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/40feb9cf-5f37-4512-b18a-5ad1f6fda2b3" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/37bc16ea-9e2b-4689-92a4-92fa0b67d2d3" />
 
-### Wildlife Documents
-At the start of combat, apply **3** **Disadvantaged** to ALL enemies
+### The Smoke
+The first time you lose HP each combat, draw **4** cards and gain 2 Energy next turn.
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/3469c713-51ba-441b-be99-59150a8c9bae" />
-<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/3f3dd603-38b4-4db7-aa9e-47a6618af3cf" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/311ed35f-9b40-4d23-8558-277c57b5ba68" />
