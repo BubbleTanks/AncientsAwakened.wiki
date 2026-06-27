@@ -43,8 +43,8 @@ Combat relic rewards are replaced with random non-Neow **Ancient** relics.
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/30a77874-2b69-4330-82bd-7b112bab6341" />
 
 ### Flawless Hammer
-Upon pickup, add a **1** **Break Beneath Me** to your **Deck**.
-(Multiplayer Version)
+Upon pickup, add a **1** **Break Beneath Me** to your **Deck**.  
+*(Has a Multiplayer Version.)*
 
 (Break Beneath Me [Attack - Cost 4] Deal 36(46) damage. Take an extra turn after this one.)  
 (Break Beneath Me (Multiplayer) [Attack - Cost 5] Deal 36(46) damage. ALL players take an extra turn after this one.)
@@ -59,8 +59,8 @@ After your first turn, take an extra turn. Whenever you play a card on your firs
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/b5820aa1-ccd6-4a4e-bba8-0a69e955d51e" />
 
 ### Monsoon Charm
-All combats drop an additional relic. **Rest Sites** are replaced with **Elites**.
-(Default Banned in Multiplayer)
+All combats drop an additional relic. **Rest Sites** are replaced with **Elites**.  
+*(Default Banned in Multiplayer.)*
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/98791769-7682-495f-a25d-40308f4004d7" />
 
