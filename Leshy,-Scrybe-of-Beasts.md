@@ -1,4 +1,4 @@
-# Leshy, Scrybe of  [Act 2]
+# Leshy, Scrybe of Beasts [Act 2]
 | Pool | Relic | Weight |
 | ---------- | ---------- | ---------- |
 | 1 | Squirrel in a Bottle | N/A |
@@ -39,9 +39,9 @@ At the start of each **Elite** combat, **Stun** ALL enemies.
 <img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/1db4c9ab-3c24-4eca-b1f7-729cf283aeb9" />
 
 ### Goobert
-Upon pickup, obtain an additional copy of up to **3** cards in your **Deck**.
+Upon pickup, obtain an additional copy of up to **2** cards in your **Deck**.
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/887804cd-d8f9-44ae-aafc-932e8136e8cd" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/8cccf329-1924-4f94-b859-734e97e3e119" />
 
 ### Miniature Moon
 Whenever you would receive **7** or less unblocked attack damage, reduce it to **1**.
@@ -68,14 +68,15 @@ You may **Mine** at **Rest Sites**.
 <img width="450" height="110" alt="image" src="https://github.com/user-attachments/assets/dbcfd8c9-9954-42e0-bbcc-5778aa119f58" />
 
 ### Squirrel in a Bottle
-At the start of each combat, add **1** **Squirrel** into your **Hand**.
+At the start of each combat, add **2** **Squirrels** into your **Hand**.
 
-(Squirrel [Skill - Cost 0] - **Retain**. Draw 3 cards. **Exhaust**.)
+(Squirrel [Skill - Cost 0] - **Retain**. Draw 2 cards. **Exhaust**.)   
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/40feb9cf-5f37-4512-b18a-5ad1f6fda2b3" />
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/37bc16ea-9e2b-4689-92a4-92fa0b67d2d3" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/79536c44-3493-45cb-89a2-6ec4bb6e259a" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/d33afc18-56bd-4f96-bb50-4b0466d63204" />
 
 ### The Smoke
-The first time you lose HP each combat, draw **4** cards and gain 2 Energy next turn.
+Upon pickup, **Enchant** a card that **Exhausts** with **Candlelit**.
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/311ed35f-9b40-4d23-8558-277c57b5ba68" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/61d8c756-ee1b-48c6-b8e6-498d28437d13" />
+<img width="450" height="145" alt="20260707201058_1" src="https://github.com/user-attachments/assets/1bc9899f-d290-4288-b6c7-7c2506c302c7" />
