@@ -5,4 +5,5 @@
 [Leshy, Scrybe of Beasts](https://github.com/BubbleTanks/AncientsAwakened/wiki/Leshy,-Scrybe-of-Beasts)
 
 ## Act 3
-[Mithrix, King of Nothing](https://github.com/BubbleTanks/AncientsAwakened/wiki/Mithrix,-King-of-Nothing#mithrix-king-of-nothing-act-3)
+[Mithrix, King of Nothing](https://github.com/BubbleTanks/AncientsAwakened/wiki/Mithrix,-King-of-Nothing#mithrix-king-of-nothing-act-3)    
+[Lunatic Cultist, Celestial Savant](https://github.com/BubbleTanks/AncientsAwakened/wiki/Lunatic-Cultist,-Celestial-Savant)
