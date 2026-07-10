@@ -15,67 +15,74 @@
 | 3 | Shimmering Bottle | N/A |
 ***
 ### Fallen Star
-Enemies in non-Boss combats have **20%** less HP.
+You may **Collect** at **Rest Sites**.
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/446a605d-38b4-41f9-bdc7-cb50dbe5e2dd" />
+(Collect - Add **1** **Starshine** to your **Deck**.)    
+(Starshine [Skill - Cost 0] - Choose one: **Exhaust** up to 4(6) cards in your **Draw Pile**, gain 1 Energy and draw 2(3) cards, or permanently **Upgrade** a card in your **Deck** after combat. **Exhaust**.)
 
-### Carving Knife
-The first **Hand** you draw each combat costs **1** less Energy that turn.
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/0e01ed27-9dd7-42b9-9576-b771c86f5a68" />
+<img width="455" height="110" alt="image" src="https://github.com/user-attachments/assets/b1859a4b-385a-47d0-aa59-77d07d87322d" />
+‎‎                                                                                                                                    
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/b89d98db-4724-4903-90d4-463e6bf064ee" />
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/4c62973d-23ba-49a1-8ec8-a2555611da7e" />
+### Mana Flower
+At the start of your turn, procure and use a random potion. Attacks deal **15%** less damage.
 
-### Film Roll
-Upon pickup, add **1** **Inscrybe** to your **Deck**.
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/e572a4e2-1bf2-421b-a0bc-85e0f8d6c158" />
 
-(Inscrybe [Attack - Cost 1] - Deal 15(20) damage. Choose a card in your **Hand** to make a copy of.)  
+### Mysterious Tablet
+Upon pickup, add **1** **Lunatic Ritual** to your **Deck**.
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/dee396a8-743f-4ffb-aadf-a6662c99a328" />
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/40f78de0-e5f7-4a1e-b6b6-bf0f9f4c33a4" />
+(Lunatic Ritual [Attack - Cost 1] - **Innate**. Gain 1(2) **Ritual**. At the start of your turn, deal 10(15) damage to ALL enemies.)  
 
-### Fish Hook
-At the start of each **Elite** combat, **Stun** ALL enemies.  
-*(Stuns stack in multiplayer.)*
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/b9ce9a6e-b34d-4d57-b5da-11106f0a5d02" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/0b527dcb-0da0-4d5a-af13-b4c40759f850" />
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/1db4c9ab-3c24-4eca-b1f7-729cf283aeb9" />
+### Nebula Tome
+At the start of your turn, choose **1** of **3** random Powers to add into your **Hand** that's free to play this turn, and shuffle **2 Cosmic Dusts** into your **Draw Pile**.
 
-### Goobert
-Upon pickup, obtain an additional copy of up to **3** cards in your **Deck**.
+(Cosmic Dust [Status - Cost U] - **Unplayable**.)  
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/887804cd-d8f9-44ae-aafc-932e8136e8cd" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/d3bba5ae-0af0-4e4d-9ed9-90d831b6c09d" />
+<img width="310" height="400" alt="image" src="https://github.com/user-attachments/assets/edbce249-c7cf-42b7-9a02-6435027d6158" />
 
-### Miniature Moon
-Whenever you would receive **7** or less unblocked attack damage, reduce it to **1**.
+### Refined Chlorophyte
+At the start of each combat, gain **5 Plating** and permanently increase it by **1**.
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/c8000ee5-4a30-445d-8259-f8a006c4246a" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/efe5b8ec-e25b-4f59-bc83-dce7ca6ce5be" />
 
-### Pack Rat
-Enemies drop an additional random reward.
-| Reward | Percentage |
-| ---------- | ---------- |
-| Gold (10-20) | 40% |
-| Potion | 30% |
-| Card Reward | 20% |
-| Relic | 10% |
+### Shimmering Bottle
+Gain 1 Energy at the start of each turn. At the end of your turn, **Transform** your **Hand**.
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/b6926e39-7120-4537-b902-232b0601d4fa" />
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/96185610-47f1-4589-981f-f6bd77b557d9" />
 
-### Prospecting Pick
-You may **Mine** at **Rest Sites**.  
+### Solar Brazier
+Upon pickup, remove up to **5** cards from your **Deck**. At the start of your turn, take **2** damage.
 
-(Mine - Gain 250-300 **Gold**.)
+<img width="425" height="550" alt="20260707201119_1_instagram_square_1080x1080" src="https://github.com/user-attachments/assets/8de92151-9a27-43a9-a3b9-b6bbe7aaa628" />
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/947159c3-19bd-44f9-8661-bc1d68f440f4" />
-<img width="450" height="110" alt="image" src="https://github.com/user-attachments/assets/dbcfd8c9-9954-42e0-bbcc-5778aa119f58" />
+### Stardust Shackles
+Upon pickup, **Enchant** up to **5** cards with **Celestial**. The first card drawn each turn is Afflicted with **Shackled**.
 
-### Squirrel in a Bottle
-At the start of each combat, add **1** **Squirrel** into your **Hand**.
+(Celestial - Gain 1 Energy.)    
+(Shackled - Add **Unplayable** to this card.)
 
-(Squirrel [Skill - Cost 0] - **Retain**. Draw 3 cards. **Exhaust**.)
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/d1a8f062-199e-4a3b-99b3-a4a1c44fe73f" />    
+                                                                                                                                                                                                                                          
+<img width="450" height="110" alt="image" src="https://github.com/user-attachments/assets/677b80ad-5250-4816-b4d7-22fe7feb294c" />
+<img width="450" height="110" alt="image" src="https://github.com/user-attachments/assets/a9518eaf-8e6d-412f-af80-6a7688b8fe29" />
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/40feb9cf-5f37-4512-b18a-5ad1f6fda2b3" />
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/37bc16ea-9e2b-4689-92a4-92fa0b67d2d3" />
+### Vortex Eye
+At the start of your turn, deal **7%** more damage for the rest of combat.
 
-### The Smoke
-The first time you lose HP each combat, draw **4** cards and gain 2 Energy next turn.
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/f65f5eee-1979-49f9-a052-28be5b583253" />
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/311ed35f-9b40-4d23-8558-277c57b5ba68" />
+### Whispering Tendrils
+Upon pickup, add up to **10 Lunacies+** to your **Deck**. Add **1 Eldritch Insanity** to your **Deck** for every **2 Lunacies** you add.
+
+(Lunacy [Skill - Cost 0] - Reduce the cost of a random card in your **Hand** to 0 this combat. **Exhaust**.)  
+(Eldritch Insanity [Curse - Cost 0] - Increase the cost of a random card in your **Hand** by 2 Energy this combat. Draw 1 card. **Exhaust**.)  
+
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/dabc0512-6c61-45fb-912c-fd49698bb284" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/5f4e214b-51b2-4382-a0ed-0272bc8cf012" />
+<img width="310" height="400" alt="image" src="https://github.com/user-attachments/assets/34e83b2d-1181-4772-9578-6a6d110229fe" />
