@@ -22,7 +22,6 @@ You may **Collect** at **Rest Sites**.
 
 <img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/0e01ed27-9dd7-42b9-9576-b771c86f5a68" />
 <img width="455" height="110" alt="image" src="https://github.com/user-attachments/assets/b1859a4b-385a-47d0-aa59-77d07d87322d" />
-‎‎                                                                                                                                    
 <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/b89d98db-4724-4903-90d4-463e6bf064ee" />
 
 ### Mana Flower
