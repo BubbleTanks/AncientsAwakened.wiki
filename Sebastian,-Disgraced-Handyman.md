@@ -74,7 +74,8 @@ Upon pickup, add **1** **Heavy Crate** and **1** **Weighed Down** to your **Deck
 
 _(The crate contains 250-300 gold, 2 potions, 1 common relic, 2 uncommon relics, 1 rare relic, 1 rare card reward, 3 regular card rewards, and 3 card removals.)_
 
-<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/5eca56f0-06a4-42a2-a832-bc7c07cb665c" />    
+<img width="425" height="550" alt="image" src="https://github.com/user-attachments/assets/5eca56f0-06a4-42a2-a832-bc7c07cb665c" />             
+     
 
 <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/a7134bab-c99f-4fa4-aaa6-f735b2dc24cf" />
 <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/2e0d3bb9-7cd2-4e5b-8b25-9650857b9ea1" />
