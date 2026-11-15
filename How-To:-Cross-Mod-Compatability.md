@@ -28,8 +28,8 @@ public void Foo(int i)
 To make a Mod Interop for this method, we would need to create a new static class (ideally in its own directory). This would require using ModInterop as well as the Other Mod's ModId & the path to its class.
 ```c#
 [ModInterop("OtherModId", "OtherMod.Namespace.MyClass")]
-public static class OtherModInterop {
-
+public static class OtherModInterop 
+{
 }
 ```
 
@@ -38,7 +38,8 @@ public static class OtherModInterop {
 Now, to be able to call `Foo`, all we need to do is put in a method name with the same name and arguments.
 ```c#
 [ModInterop("OtherModId", "OtherMod.Namespace.MyClass")]
-public static class OtherModInterop {
+public static class OtherModInterop 
+{
    public static void Foo(int a) // the variable name can be changed, the important parts are the type & order 
    {
       // You can and should leave this empty. Any code put in here will always run, even if the other mod is loaded.
@@ -69,7 +70,8 @@ public string Foo(int i)
 Now, when making our Interop we can do this:
 ```c#
 [ModInterop("OtherModId", "OtherMod.Namespace.MyClass")]
-public static class OtherModInterop {
+public static class OtherModInterop 
+{
    public static string Foo(int a) 
    {
       return "MyString";
@@ -85,7 +87,8 @@ The return statement will only return what you put in if the mod isn't loaded. T
 You can even do this for fields that you aren't using. For example:
 ```c#
 [ModInterop("OtherModId", "OtherMod.Namespace.MyClass")]
-public static class OtherModInterop {
+public static class OtherModInterop 
+{
    public static string Bar { get; set; } = null; // Since the string isn't nullable, a null value would mean that the mod isn't loaded (or it's poorly programmed).
 }
 ```
@@ -107,7 +110,8 @@ At the moment, Ancients Awakened contains two different Extension classes. For t
 Here's an example of an Interop static class for this Extension. This should ideally be its own class in its own directory.
 ```c#
 [ModInterop("AncientsAwakened", "AncientsAwakened.AncientsAwakenedCode.CrossModCompatability.CustomPerfectedCardExtension")]
-public static class AncientsAwakenedInterop {
+public static class AncientsAwakenedInterop 
+{
    public static void AddPerfectedCardForCustomCharacters(this CardModel cardModel, CardModel originalCardModel)
    {
       // Since this is a void, this method can be empty.
@@ -146,7 +150,8 @@ The way of handling Experimental cards are very similar. Check the summary of th
 We'll be using the example from before, and be using the 2nd method.
 ```c#
 [ModInterop("AncientsAwakened", "AncientsAwakened.AncientsAwakenedCode.CrossModCompatability.CustomPerfectedCardExtension")]
-public static class AncientsAwakenedInterop {
+public static class AncientsAwakenedInterop 
+{
    public static void AddPerfectedCardForCustomCharacters(this CardModel cardModel, CardModel originalCardModel)
    {
       // Since this is a void, this method can be empty.
@@ -170,4 +175,35 @@ public class MyPerfectedStrike : MyModCard
 
 This will handle the VisualCardPool aspect, while defaulting back to the regular Pool if Ancients Awakened isn't loaded.
 
+***
+
 ## 3. Unloading Cards
+This section isn't handled through Interops, but you can use Interops to save a bit of time.
+
+This example is taken from The Sorceress, with some modifications
+```c#
+[HarmonyPatch]
+public class CrossCompatCardPoolPatch
+{
+    [HarmonyPatch(typeof(CardPoolModel), "AllCards", MethodType.Getter)]
+    public static class SorceressPoolPostfix
+    {
+        [HarmonyPostfix]
+        public static void SorceressCardPoolPostfix(ref IEnumerable<CardModel> __result, CardPoolModel __instance)
+        {
+            if (__instance is not TokenCardPool && __instance is not EventCardPool)
+                return;
+        
+            List<CardModel> list = __result.ToList();
+
+            if (AncientsAwakenedInterop.PerfectedCardPool(null) == null) // Or whatever value it would return when the mod is not loaded.
+            {
+                list.RemoveAll(c => c is TheSorceressModAncientsAwakenedCard); // You can remove the cards manually, or just mark all the cards with some defining property.
+            }
+            __result = list;
+        }
+    }
+}
+```
+
+The Interop is used as a quick way of identifying if the mod is loaded, without having to use `AccessTools` or some other method. Note this does result in some minor lag when used on a larger scale, and could likely be optimized. (If you find a way, contact me!)
