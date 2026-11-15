@@ -207,7 +207,7 @@ public class CrossCompatCardPoolPatch
 ```
 
 Additionally, in your Character's CardPoolModel:
-```
+```c#
     public override IEnumerable<CardModel> AllCards
     {
         get
