@@ -29,7 +29,7 @@ Now, to be able to call `Foo`, all we need to do is put in a method name with th
 ```c#
 [ModInterop("OtherModId", "OtherMod.Namespace.MyClass")]
 public static class OtherModInterop {
-   public void Foo(int a) // the variable name can be changed, the important parts are the type & order 
+   public static void Foo(int a) // the variable name can be changed, the important parts are the type & order 
    {
       // You can and should leave this empty. Any code put in here will always run, even if the other mod is loaded.
    }
@@ -40,7 +40,7 @@ Now, when we call this method in our own code, if the Mod is loaded, the code wi
 
 There's a lot more complexity and nuance you can achieve (look at the baselib wiki for that), but this is the basic structure of what occurs for Ancient Awakened's compat methods. 
 
-Now, there's one more quick thing to overview that is very handy is with non-void methods. Let's take a look at `Foo` again, but this time, make it return a String.
+Now, there's one more quick thing to overview that is very handy is with non-void methods. Let's take a look at `Foo` again, but this time, make it return a `String`.
 ```c#
 public string Foo(int i) 
 {
@@ -48,3 +48,21 @@ public string Foo(int i)
 }
 ```
 
+Now, when making our Interop we can do this:
+```c#
+[ModInterop("OtherModId", "OtherMod.Namespace.MyClass")]
+public static class OtherModInterop {
+   public static string Foo(int a) 
+   {
+      return "MyString";
+   }
+}
+```
+
+The return statement will only return what you put in if the mod isn't loaded. Therefore, this allows for a quick check of a mod's presence without requiring any extra code by simply utilizing a default return value that wouldn't normally be present. You can even do this for fields that you aren't using. For example:
+```c#
+[ModInterop("OtherModId", "OtherMod.Namespace.MyClass")]
+public static class OtherModInterop {
+   public static string Bar { get; set; } = null; // Since the string isn't nullable, a null value would mean that the mod isn't loaded (or it's poorly programmed).
+}
+```
