@@ -178,56 +178,38 @@ This will handle the VisualCardPool aspect, while defaulting back to the regular
 ***
 
 ## 3. Unloading Cards
-This section isn't handled through Interops, but you can use Interops to save a bit of time. Note that this does result a decent amount of effort, or the game will lag. Ideally, this will become obsolete once BaseLib adds a proper method.
+This section isn't handled through Interops, but you can use Interops to save a bit of time. This will be assuming you use Alchyr's ModTemplate as the basis for your mod, and you are using a derivative of CustomCardModel.
 
-This example is taken from The Sorceress, with some modifications
+This example is courtesy of wyrdautumn
+
+Your Character's CustomCardModel abstract should look something like this.
 ```c#
-[HarmonyPatch]
-public class CrossCompatCardPoolPatch
-{
-    [HarmonyPatch(typeof(CardPoolModel), "AllCards", MethodType.Getter)]
-    public static class SorceressPoolPostfix
-    {
-        [HarmonyPostfix]
-        public static void SorceressCardPoolPostfix(ref IEnumerable<CardModel> __result, CardPoolModel __instance)
-        {
-            if (__instance is not TokenCardPool && __instance is not EventCardPool)
-                return;
-        
-            List<CardModel> list = __result.ToList();
+public abstract class MyModCard(int cost, CardType type, CardRarity rarity, TargetType target) :
+CustomCardModel(cost, type, rarity, target)
+```
 
-            if (AncientsAwakenedInterop.PerfectedCardPool(null) == null) // Or whatever value it would return when the mod is not loaded.
-            {
-                list.RemoveAll(c => c is TheSorceressModAncientsAwakenedCard); // You can remove the cards manually, or just mark all the cards with some defining property.
-            }
-            __result = list;
+What we want to do, is add in an extra argument like so
+```c#
+public abstract class MyModCard(int cost, CardType type, CardRarity rarity, TargetType target, bool autoAdd = true) :
+CustomCardModel(cost, type, rarity, target, library, autoAdd: autoAdd)
+```
+
+This allows you to control whether a card is auto added or not by altering the bool in the code. If the card is apart of Mod Compatibility content, you would set `autoAdd` to false.
+
+Afterwards, you need to check for the mod and add the content back if the mod is detected. You can do this manually for each card, or you can create a derived class of your Character's CustomCardModel that would do this for you.
+```c#
+public abstract class MyModAncientsAwakenedCard : MyModCard
+{
+    public MyModAncientsAwakenedCard(int cost, CardType type, CardRarity rarity, TargetType target, bool autoAdd = false) : base(cost, type, rarity, target, autoAdd: autoAdd) // you could also just set this to always be false.
+    {
+        if (AncientsAwakenedInterop.PerfectedCardPool(null) != null) // you check for whatever default return value would be.
+        {
+            CustomContentDictionary.AddModel(GetType());
         }
     }
 }
 ```
 
-Additionally, in your Character's CardPoolModel:
-```c#
-    public override IEnumerable<CardModel> AllCards
-    {
-        get
-        {
-            if (_allCards == null)
-            {
-                _allCards = this.GenerateAllCards();
-                _allCards = ModHelper.ConcatModelsFromMods(this, _allCards).ToArray();
-
-                if (AncientsAwakenedInterop.PerfectedCardPool(null) == null)
-                {
-                    _allCards = _allCards.Where(c => c is not TheSorceressModAncientsAwakenedCard).ToArray();
-                }
-            }
-            return _allCards;
-        }
-    }
-```
-The second part is needed to reduce the lag whenever the game accesses your character's card pool.
-
-These both serve to remove the Ancients Awakened cards when the mod isn't found, removing them from appearing in game and in the compendium.
+If it detects that the mod is there, it will manually add the card to the CustomContentDictionary, and therefore load it. Otherwise it won't be added in the first place, which resolves any unintended issues.
 
 The Interop is used as a quick way of identifying if the mod is loaded, without having to use `AccessTools` or some other method. Note this does result in some minor lag when used on a larger scale, and could likely be optimized. (If you find a way, contact me!)
