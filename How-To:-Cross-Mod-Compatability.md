@@ -178,7 +178,7 @@ This will handle the VisualCardPool aspect, while defaulting back to the regular
 ***
 
 ## 3. Unloading Cards
-This section isn't handled through Interops, but you can use Interops to save a bit of time.
+This section isn't handled through Interops, but you can use Interops to save a bit of time. Note that this does result a decent amount of effort, or the game will lag. Ideally, this will become obsolete once BaseLib adds a proper method.
 
 This example is taken from The Sorceress, with some modifications
 ```c#
@@ -205,5 +205,29 @@ public class CrossCompatCardPoolPatch
     }
 }
 ```
+
+Additionally, in your Character's CardPoolModel:
+```
+    public override IEnumerable<CardModel> AllCards
+    {
+        get
+        {
+            if (_allCards == null)
+            {
+                _allCards = this.GenerateAllCards();
+                _allCards = ModHelper.ConcatModelsFromMods(this, _allCards).ToArray();
+
+                if (AncientsAwakenedInterop.PerfectedCardPool(null) == null)
+                {
+                    _allCards = _allCards.Where(c => c is not TheSorceressModAncientsAwakenedCard).ToArray();
+                }
+            }
+            return _allCards;
+        }
+    }
+```
+The second part is needed to reduce the lag whenever the game accesses your character's card pool.
+
+These both serve to remove the Ancients Awakened cards when the mod isn't found, removing them from appearing in game and in the compendium.
 
 The Interop is used as a quick way of identifying if the mod is loaded, without having to use `AccessTools` or some other method. Note this does result in some minor lag when used on a larger scale, and could likely be optimized. (If you find a way, contact me!)
