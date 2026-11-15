@@ -3,4 +3,4 @@ This is a list of all mods with Cross Mod Compatibility, with links! This is als
 _If you would like to be added to the list, contact SoytheProton or CrypticAurora and we'll look into it._
 
 # List of Mods
-None! (For now...)
+* [The Sorceress by wyrdautumn](https://github.com/wyrdautumn/TheSorceress-StS2)
