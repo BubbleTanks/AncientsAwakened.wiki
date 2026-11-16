@@ -1,4 +1,4 @@
-This is a list of all mods with Cross Mod Compatibility, with links! This is also a good place to find examples, and consequently all mods that are listed will be using Interops instead of a messy workaround.
+This is a list of all mods with Cross Mod Compatibility, with links! This is also a good place to find examples, and consequently all mods that are listed will be using Interops instead of a messy workaround. (Feel free to contact us if you need help converting from said messy workaround.)
 
 _If you would like to be added to the list, contact SoytheProton or CrypticAurora and we'll look into it._
 
