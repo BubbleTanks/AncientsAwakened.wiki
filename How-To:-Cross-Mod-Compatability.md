@@ -143,6 +143,9 @@ This will set it up automatically if the mod is loaded, or do nothing if the mod
 
 The way of handling Experimental cards are very similar. Check the summary of the method for more info if you need help.
 
+**!!IMPORTANT!!**
+_If you are running into issues where the game cannot find the original Strike/Defend, try calling the method in the original Strike/Defend's constructor and manually putting in both version, as sometimes the ordering will cause issues. This will be fixed in a later version._
+
 ***
 
 ## 2. Visual Card Pool
