@@ -5,3 +5,5 @@ _If you would like to be added to the list, contact SoytheProton or CrypticAuror
 # List of Mods
 * [The Sorceress by wyrdautumn](https://github.com/wyrdautumn/TheSorceress-StS2)
 * [The Engineer by lovecMC](https://github.com/r2Nexus/The-Engineer)
+* [The Wildfire by wyrdautumn](https://github.com/wyrdautumn/TheWildfire)
+* [The Alchemist by sethmcleod](https://github.com/sethmcleod/sts2-the-alchemist)
